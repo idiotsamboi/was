@@ -69,29 +69,23 @@
     <div class="head center reveal">
       <span class="eyebrow">Linux and Raspberry Pi</span>
       <h2>One set of commands sets everything up.</h2>
-      <p class="lead" style="margin:0 auto">Needs Python 3.10 or newer. No database server, no Docker.</p>
+      <p class="lead" style="margin:0 auto">One package per machine type, x86_64 or ARM64. Nothing else to install.</p>
     </div>
 
     <ol class="rail">
-      <li class="reveal"><h3>Install tools</h3><p>Python and git.</p></li>
-      <li class="reveal d1"><h3>Get the code</h3><p>Cloned into ~/was.</p></li>
-      <li class="reveal d2"><h3>Start the service</h3><p>Runs on boot, with nightly backups.</p></li>
-      <li class="reveal d3"><h3>Open and sign up</h3><p>Use the one-time setup code from the log.</p></li>
+      <li class="reveal"><h3>Download</h3><p>The package for your machine.</p></li>
+      <li class="reveal d1"><h3>Check and install</h3><p>Checksum verified, then installed.</p></li>
+      <li class="reveal d2"><h3>Start it</h3><p>Type <code class="mono">was</code> in a terminal.</p></li>
+      <li class="reveal d3"><h3>Open and sign up</h3><p>Use the one-time setup code from the terminal.</p></li>
     </ol>
 
     <div class="card-box reveal" style="margin-top:44px">
       <span class="eyebrow">Option A: copy the commands</span>
       <h3 style="margin-bottom:6px">Paste them into your terminal.</h3>
-      <p class="note" style="margin-bottom:0">Read each command before you press Enter.</p>
+      <p class="note" style="margin-bottom:0">The first line downloads the installer. Read it first with <code class="mono">less was-linux-setup.sh</code> if you like.</p>
       <div class="cmd">
-        <code id="linux-cmds">sudo apt install -y python3 python3-venv git
-git clone https://github.com/idiotsamboi/was ~/was
-cd ~/was
-scripts/install.sh
-sudo cp deploy/was.service deploy/was-backup.service deploy/was-backup.timer /etc/systemd/system/
-sudo systemctl daemon-reload
-sudo systemctl enable --now was was-backup.timer
-journalctl -u was | grep "setup code"</code>
+        <code id="linux-cmds">curl -fLO https://raw.githubusercontent.com/idiotsamboi/was/main/downloads/was-linux-setup.sh
+bash was-linux-setup.sh</code>
       </div>
       <div class="cmd-bar">
         <button class="btn" type="button" data-copy="linux-cmds" data-copy-status="copy-status">
@@ -123,8 +117,8 @@ journalctl -u was | grep "setup code"</code>
 
     <div class="card-box reveal" style="margin-top:24px">
       <span class="eyebrow">Then</span>
-      <h3>Open the address from the service log and create the owner account.</h3>
-      <p class="note">The one-time setup code appears in the log. Check it with <code class="mono">journalctl -u was | grep "setup code"</code>.</p>
+      <h3>Open http://127.0.0.1:8765 and create the owner account.</h3>
+      <p class="note">The one-time setup code is printed in the terminal where <code class="mono">was</code> runs, and saved in <code class="mono">~/.local/share/was/setup-token</code>. Keep the terminal open while the app runs.</p>
     </div>
   </div>
 </section>
