@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="argument map illustration">
+<rect width="640" height="420" rx="20" fill="#fffdf9"/>
+<rect x="60" y="40" width="380" height="54" rx="12" fill="#f1eee7"/>
+<rect x="60" y="40" width="8" height="54" rx="4" fill="#6a4c93"/>
+<text x="86" y="74" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#24211c">Defines</text>
+<line x1="250" y1="94" x2="250" y2="106" stroke="#6b655b" stroke-width="2"/>
+<rect x="120" y="120" width="380" height="54" rx="12" fill="#f1eee7"/>
+<rect x="120" y="120" width="8" height="54" rx="4" fill="#3d7a4f"/>
+<text x="146" y="154" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#24211c">Evidence</text>
+<line x1="310" y1="174" x2="310" y2="186" stroke="#6b655b" stroke-width="2"/>
+<rect x="60" y="200" width="380" height="54" rx="12" fill="#f1eee7"/>
+<rect x="60" y="200" width="8" height="54" rx="4" fill="#9b3d6b"/>
+<text x="86" y="234" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#24211c">Objection</text>
+<line x1="250" y1="254" x2="250" y2="266" stroke="#6b655b" stroke-width="2"/>
+<rect x="120" y="280" width="380" height="54" rx="12" fill="#f1eee7"/>
+<rect x="120" y="280" width="8" height="54" rx="4" fill="#2f7f86"/>
+<text x="146" y="314" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#24211c">Response</text>
+<line x1="310" y1="334" x2="310" y2="346" stroke="#6b655b" stroke-width="2"/>
+<rect x="60" y="360" width="380" height="54" rx="12" fill="#f1eee7"/>
+<rect x="60" y="360" width="8" height="54" rx="4" fill="#a33a2c"/>
+<text x="86" y="394" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#24211c">Conclusion</text>
+</svg>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download — was?</title>
+  <meta name="description" content="Download was? for Windows, or set it up on Linux and a Raspberry Pi.">
+  <meta name="theme-color" content="#3d5a80">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="was? home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reverse/horizontal.svg"><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"></picture></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="features.html">Features</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a class="btn" style="padding:10px 16px;font-size:.95rem" href="download.html" aria-current="page" data-dl="windowsInstaller">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Download</span>
+    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Get was? on your computer.</h1>
+    <p class="lead">Windows has an installer and a portable program. Linux and Raspberry Pi run the same app from the source.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="dl-grid">
+      <article class="dl primary reveal">
+        <span class="eyebrow" style="margin:0">Recommended</span>
+        <h3>Windows installer</h3>
+        <p class="meta">Windows 10 or 11 · about 40 MB · adds Start menu and desktop shortcuts</p>
+        <a class="btn" href="#download-status" data-dl="windowsInstaller" aria-disabled="true">Download Was-Setup.exe</a>
+      </article>
+      <article class="dl reveal d1">
+        <span class="eyebrow" style="margin:0">No install</span>
+        <h3>Windows portable</h3>
+        <p class="meta">Windows 10 or 11 · about 46 MB · one file you can keep on a USB stick</p>
+        <a class="btn ghost" href="#download-status" data-dl="windowsPortable" aria-disabled="true">Download Was-Portable.exe</a>
+      </article>
+      <article class="dl reveal d2">
+        <span class="eyebrow" style="margin:0">Linux and Raspberry Pi</span>
+        <h3>Run from source</h3>
+        <p class="meta">Any Linux, including Raspberry Pi and Orange Pi. Python 3.10 or newer.</p>
+        <a class="btn ghost" href="setup.html">Setup guide</a>
+      </article>
+    </div>
+
+    <p id="download-status" class="note" data-status style="margin-top:24px">
+      Public downloads open with the first release. Until then the buttons are inactive; use the <a href="setup.html">Linux setup guide</a> to run it yourself.
+    </p>
+
+    <div class="warn">
+      <strong>Windows will warn you the first time.</strong> SmartScreen shows "Windows protected your PC" because the program is not yet code-signed. Choose <em>More info</em>, then <em>Run anyway</em>. Only download from this page or the project's GitHub releases.
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap steps-plain prose" style="max-width:44em">
+    <h2>After you install</h2>
+    <ol>
+      <li>Open was? and run the first-time setup: choose your library folder, create an account, and optionally add an AI key.</li>
+      <li>Add a document from the Library, or paste some text to try it.</li>
+      <li>Read it in the Reader, and open the argument map when you want the structure.</li>
+    </ol>
+    <p>Each Windows user gets their own settings and library. Only one copy of was? runs per user at a time.</p>
+    <p><a href="setup.html">Full setup guide →</a> · <a href="privacy.html">What stays on your computer →</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"><p>Big ideas. Little bot.<br>A source-grounded reading companion.</p></div>
+      <div><ul><li><a href="features.html">Features</a></li><li><a href="download.html">Download</a></li><li><a href="setup.html">Setup</a></li></ul></div>
+      <div><ul><li><a href="privacy.html">Privacy</a></li><li><a href="setup.html#ai-keys">AI keys</a></li><li><a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">Source code</a></li></ul></div>
+    </div>
+    <p class="foot-note">© <span data-year>2026</span> was?. Built for careful readers.</p>
+  </div>
+</footer>
+</body>
+</html>

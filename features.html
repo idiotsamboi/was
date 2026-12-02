@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features — was?</title>
+  <meta name="description" content="Every part of was?: the reader, library, argument map, concept graph, guided questions, research search, notebook and study tools.">
+  <meta name="theme-color" content="#3d5a80">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="was? home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reverse/horizontal.svg"><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"></picture></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="features.html" aria-current="page">Features</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a class="btn" style="padding:10px 16px;font-size:.95rem" href="download.html" data-dl="windowsInstaller">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Features</span>
+    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Everything a close reading needs, in one place.</h1>
+    <p class="lead">was? is organised around the work of reading: finding the text, following the argument, understanding the concepts, and remembering what you learned.</p>
+    <ul class="toc" aria-label="On this page">
+      <li><a href="#reader">Reader</a></li>
+      <li><a href="#library">Library</a></li>
+      <li><a href="#argument">Argument map</a></li>
+      <li><a href="#concepts">Concepts</a></li>
+      <li><a href="#questions">Guided questions</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#notebook">Notebook</a></li>
+      <li><a href="#study">Study</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reader" style="padding-top:40px">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Reader</span>
+      <h2>Read closely, without losing your place.</h2>
+      <p class="lead">Text reflows to your window. Choose a theme and typography, and move through the table of contents or the page view when a PDF needs it.</p>
+      <ul class="checks">
+        <li>Highlights, notes and bookmarks attached to passages.</li>
+        <li>Side-by-side reading of two documents.</li>
+        <li>Resizable panels and keyboard navigation.</li>
+        <li>Focus mode to hide everything but the text.</li>
+      </ul>
+    </div>
+    <div class="split-art reveal d1"><img src="assets/graphics/illustrations/reader-page.svg" alt="Reader with a highlighted passage" width="640" height="420" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="library" class="section-alt">
+  <div class="wrap split flip">
+    <div class="split-art reveal"><img src="assets/graphics/illustrations/library-shelf.svg" alt="Library shelf of books" width="640" height="420" loading="lazy"></div>
+    <div class="reveal d1">
+      <span class="eyebrow">Library</span>
+      <h2>Bring in what you already have.</h2>
+      <p class="lead">Upload files, paste text or import a web page. was? keeps your originals, checks for duplicates, and tracks your progress through each document.</p>
+      <ul class="checks">
+        <li>PDF, EPUB, DOCX, HTML, Markdown and plain text.</li>
+        <li>Optional OCR for scanned PDFs.</li>
+        <li>Search, sort, tags and metadata editing.</li>
+        <li>Imports that resume if they are interrupted.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="argument">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow reveal">Argument analysis</span>
+      <h2 class="reveal d1">Follow how the argument is built.</h2>
+      <p class="lead reveal d2">Each passage can take a reading role: defines, argues, evidence, objection, response, conclusion. Build the map from the text, or let the AI suggest one and review it.</p>
+    </div>
+    <div class="reveal d2">
+    <div class="amap" role="img" aria-label="Example argument map: Defines leads to Argues; Argues leads to Illustrates and Objects; Objects leads to Responds, which leads to Concludes.">
+      <svg viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true"><path d="M300 230 C500.0 230, 500.0 170, 700 170"/><path d="M700 170 C890.0 170, 890.0 270, 1080 270"/><path d="M700 170 C630.0 170, 630.0 560, 560 560"/><path d="M560 560 C770.0 560, 770.0 600, 980 600"/><path d="M980 600 C1180.0 600, 1180.0 440, 1380 440"/><path d="M1080 270 C1230.0 270, 1230.0 440, 1380 440"/></svg>
+        <div class="anode float-n" style="--c:var(--r-defines); left:18.750%; top:25.556%">Defines</div>
+        <div class="anode d-2" style="--c:var(--r-argues); left:43.750%; top:18.889%">Argues</div>
+        <div class="anode " style="--c:var(--r-evidence); left:67.500%; top:30.000%">Illustrates</div>
+        <div class="anode d-4" style="--c:var(--r-objection); left:35.000%; top:62.222%">Objects</div>
+        <div class="anode float-n" style="--c:var(--r-response); left:61.250%; top:66.667%">Responds</div>
+        <div class="anode d-2" style="--c:var(--r-conclusion); left:86.250%; top:48.889%">Concludes</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="concepts" class="section-alt">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Concepts and knowledge graph</span>
+      <h2>See how a term travels across your library.</h2>
+      <p class="lead">Concepts are linked to the passages that use them. Compare how two authors define the same term, and watch the graph grow as you read.</p>
+      <ul class="checks">
+        <li>Every link points back to a cited passage.</li>
+        <li>You accept, reject or add links yourself.</li>
+        <li>Expand the graph gradually, one neighbourhood at a time.</li>
+      </ul>
+    </div>
+    <div class="grid-2 reveal d1" style="margin-top:0">
+      <article class="card"><div class="ico"><img src="assets/line-accent/concept-map.svg" alt=""></div><h3>Glossary</h3><p>Terms and definitions drawn from your reading.</p></article>
+      <article class="card"><div class="ico"><img src="assets/line-accent/search.svg" alt=""></div><h3>Cross-document comparison</h3><p>Put one concept side by side across two documents, with optional AI help that checks its citations.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="wrap split flip">
+    <div class="split-art reveal"><img src="assets/line-accent/sparkle.svg" alt="" width="24" height="24" style="width:72px;height:72px;margin:24px auto"><p class="center note" style="margin:0 0 18px">Help you can dial up or down.</p></div>
+    <div class="reveal d1">
+      <span class="eyebrow">Guided questions</span>
+      <h2>Reason it out yourself, then compare.</h2>
+      <p class="lead">Start with a question, not an answer. Five levels of help let you choose how much the bot does, and you can set the level for each document.</p>
+      <ul class="checks">
+        <li>Level 1 asks guiding questions. Higher levels explain more.</li>
+        <li>One-off direct answers when you need them.</li>
+        <li>Tutor styles to match how you like to be taught.</li>
+        <li>Answers are checked against the passages they cite.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="section-alt">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow reveal">Research</span>
+      <h2 class="reveal d1">Find sources, then bring them in.</h2>
+      <p class="lead reveal d2">Search scholarly and public-domain registries in one place. Import open full texts, keep the provenance, and export citations.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal"><h3>Search registries</h3><p>Crossref, OpenAlex, Project Gutenberg, Wikisource, the Internet Encyclopedia of Philosophy and Marxists.org.</p></article>
+      <article class="card reveal d1"><h3>Keep provenance</h3><p>Every saved source records where it came from, and sits in your project.</p></article>
+      <article class="card reveal d2"><h3>Export citations</h3><p>Markdown and BibTeX, plus Chicago and author-date bibliographies from the thesis workshop.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="notebook">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Notebook</span>
+      <h2>Your thinking, linked to your sources.</h2>
+      <p class="lead">Write notes that link to passages and to each other, with backlinks shown automatically. Export everything when you need to write.</p>
+      <ul class="checks">
+        <li>Five kinds of note, with tags.</li>
+        <li>Wiki-style links and backlinks.</li>
+        <li>Evidence collections for an argument you are building.</li>
+        <li>A thesis workshop: narrow the question, map counterarguments, draft an outline.</li>
+      </ul>
+    </div>
+    <div class="split-art reveal d1"><img src="assets/line-accent/notes.svg" alt="" width="24" height="24" style="width:72px;height:72px;margin:24px auto"><p class="center note" style="margin:0 0 18px">Notes, evidence and outlines, exported to Markdown or text.</p></div>
+  </div>
+</section>
+
+<section id="study" class="section-alt">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow reveal">Study</span>
+      <h2 class="reveal d1">Remember what you read.</h2>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal"><div class="ico"><img src="assets/line-accent/flashcard.svg" alt=""></div><h3>Flashcards</h3><p>Spaced review that brings cards back just before you would forget them.</p></article>
+      <article class="card reveal d1"><div class="ico"><img src="assets/line-accent/check.svg" alt=""></div><h3>Comprehension checks</h3><p>Short questions about what you read, with feedback you can act on.</p></article>
+      <article class="card reveal d2"><div class="ico"><img src="assets/line-accent/timeline.svg" alt=""></div><h3>Reading plans</h3><p>Set a finish date. See whether you are ahead or behind, and where to stop each day.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="band reveal">
+      <img class="mascot-bg" src="assets/mark-knockout.svg" alt="" aria-hidden="true">
+      <h2>See it working on your own text.</h2>
+      <p>Download the Windows app, or run it on Linux and a Raspberry Pi.</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" style="background:var(--surface);color:var(--accent)" href="download.html" data-dl="windowsInstaller">Download</a>
+        <a class="btn ghost" style="color:var(--accent-ink);border-color:rgba(255,255,255,.4)" href="setup.html">Setup guide</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"><p>Big ideas. Little bot.<br>A source-grounded reading companion.</p></div>
+      <div><ul><li><a href="features.html">Features</a></li><li><a href="download.html">Download</a></li><li><a href="setup.html">Setup</a></li></ul></div>
+      <div><ul><li><a href="privacy.html">Privacy</a></li><li><a href="setup.html#ai-keys">AI keys</a></li><li><a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">Source code</a></li></ul></div>
+    </div>
+    <p class="foot-note">© <span data-year>2026</span> was?. Built for careful readers.</p>
+  </div>
+</footer>
+</body>
+</html>

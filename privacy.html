@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — was?</title>
+  <meta name="description" content="What was? stores, what leaves your computer, and how AI keys are handled.">
+  <meta name="theme-color" content="#f3ebd6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="was? home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reverse/horizontal.svg"><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"></picture></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="features.html">Features</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a class="btn sm" href="download.html" data-dl="windowsInstaller">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">Privacy</span>
+    <h1 class="reveal d1">Your sources stay<br>on your side.</h1>
+    <p class="lead reveal d2">A plain picture of what was? keeps, what it sends, and what you control.</p>
+  </div>
+</section>
+
+<!-- BOUNDARY DIAGRAM -->
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="boundary reveal">
+      <div class="zone home">
+        <h3><img src="assets/line-accent/local-home.svg" alt="">Your computer</h3>
+        <div class="items">
+          <span>Library</span><span>Notes</span><span>Highlights</span><span>Backups</span>
+        </div>
+      </div>
+      <div class="pipe-arrow" aria-hidden="true">
+        <div class="line"></div>
+        <strong>Only when you ask</strong>
+        <div class="line"></div>
+      </div>
+      <div class="zone">
+        <h3><img src="assets/line-accent/key.svg" alt="">Your chosen AI provider</h3>
+        <div class="items two"><span>The passages for that one request</span></div>
+      </div>
+    </div>
+    <div class="never reveal d1">
+      <span>AI keys never shown again</span>
+      <span>Local network addresses blocked</span>
+      <span>Nightly backups you control</span>
+    </div>
+  </div>
+</section>
+
+<!-- THREE RINGS -->
+<section class="tint">
+  <div class="wrap">
+    <div class="head center reveal"><span class="eyebrow">At a glance</span><h2>Three kinds of data.</h2></div>
+    <div class="rings">
+      <div class="ring-card reveal">
+        <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="46" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="55" cy="55" r="46" fill="none" stroke="var(--r-evidence)" stroke-width="10" stroke-dasharray="289" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 55 55)"/><text x="55" y="62" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="var(--ink)">Local</text></svg>
+        <h3>Stored on your computer</h3>
+        <p>Your library, notes, highlights and study data.</p>
+      </div>
+      <div class="ring-card reveal d1">
+        <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="46" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="55" cy="55" r="46" fill="none" stroke="var(--r-argues)" stroke-width="10" stroke-dasharray="289" stroke-dashoffset="250" stroke-linecap="round" transform="rotate(-90 55 55)"/><text x="55" y="62" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="var(--ink)">On ask</text></svg>
+        <h3>Sent only when you ask</h3>
+        <p>AI help sends the passages for that request to one provider.</p>
+      </div>
+      <div class="ring-card reveal d2">
+        <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="46" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="55" cy="55" r="46" fill="none" stroke="var(--muted)" stroke-width="10" stroke-dasharray="289" stroke-dashoffset="289" stroke-linecap="round" transform="rotate(-90 55 55)"/><text x="55" y="62" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="var(--ink)">Never</text></svg>
+        <h3>Never sent</h3>
+        <p>Your AI keys in clear text, and any key once saved.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW TABLE -->
+<section>
+  <div class="wrap">
+    <div class="head center reveal"><span class="eyebrow">Data flow</span><h2>Where each thing goes.</h2></div>
+    <ul class="flow">
+      <li class="reveal"><span class="chip" style="--c:var(--r-intro)"><img src="assets/line-accent/library.svg" alt=""></span><div><b>Your library and notes</b><small>Saved in your data folder.</small></div><span class="pill stay">Stays here</span></li>
+      <li class="reveal d1"><span class="chip" style="--c:var(--r-argues)"><img src="assets/line-accent/sparkle.svg" alt=""></span><div><b>AI help</b><small>Only the passages for that request, to the provider you chose.</small></div><span class="pill ask">When you ask</span></li>
+      <li class="reveal d2"><span class="chip" style="--c:var(--r-response)"><img src="assets/line-accent/link.svg" alt=""></span><div><b>Importing from a web address</b><small>The page is fetched from that address. Private network addresses are blocked.</small></div><span class="pill ask">When you ask</span></li>
+      <li class="reveal d3"><span class="chip" style="--c:var(--r-evidence)"><img src="assets/line-accent/search.svg" alt=""></span><div><b>Research searches</b><small>Your search terms go to the registry you search.</small></div><span class="pill ask">When you search</span></li>
+      <li class="reveal d4"><span class="chip" style="--c:var(--r-conclusion)"><img src="assets/line-accent/key.svg" alt=""></span><div><b>Your AI keys</b><small>Encrypted at rest. Never sent back to the browser.</small></div><span class="pill never">Never shown</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- KEYS + BACKUPS -->
+<section class="tint">
+  <div class="wrap">
+    <div class="split" style="gap:40px">
+      <div class="card-box reveal">
+        <span class="eyebrow">AI keys</span>
+        <h3>Encrypted. You can replace a key, never read it back.</h3>
+        <p class="note">Keys can be entered only over HTTPS, over a private Tailscale network, or on the machine itself.</p>
+        <div class="keys">
+          <span>OpenRouter</span><span>Groq</span><span>Google Gemini</span><span>Cerebras</span><span>Mistral</span><span>Together AI</span><span>DeepSeek</span><span>OpenAI</span>
+        </div>
+      </div>
+      <div class="card-box reveal d1">
+        <span class="eyebrow">Backups</span>
+        <h3>A nightly copy you can restore.</h3>
+        <div class="backup">
+          <span>Database</span><i>+</i><span>Uploaded files</span><i>+</i><span>Key file</span><i>→</i><span>Backups folder</span>
+        </div>
+        <p class="note" style="margin-top:18px">The key file is inside the backup, so keep copies somewhere private.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTROL -->
+<section>
+  <div class="wrap">
+    <div class="head center reveal"><span class="eyebrow">Your control</span><h2>You decide what stays.</h2></div>
+    <div class="tiles">
+      <article class="tile reveal" style="--c:var(--r-intro)"><div class="chip"><img src="assets/line-accent/notes.svg" alt=""></div><h3>Delete</h3><p>Remove a document or a note at any time.</p></article>
+      <article class="tile reveal d1" style="--c:var(--r-argues)"><div class="chip"><img src="assets/line-accent/question.svg" alt=""></div><h3>Switch AI off</h3><p>Turn AI off per document, or remove a key.</p></article>
+      <article class="tile reveal d2" style="--c:var(--r-evidence)"><div class="chip"><img src="assets/line-accent/terminal.svg" alt=""></div><h3>Read the code</h3><p>The project is open to inspection on GitHub.</p></article>
+    </div>
+    <p class="note reveal center" style="margin-top:40px">A plain-language summary of how the app works today, not legal advice. If anything here does not match the app, report it on <a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">GitHub</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"><p>Big ideas. Little bot.</p></div>
+      <div><ul><li><a href="features.html">Features</a></li><li><a href="download.html">Download</a></li><li><a href="setup.html">Setup</a></li></ul></div>
+      <div><ul><li><a href="privacy.html">Privacy</a></li><li><a href="setup.html#ai-keys">AI keys</a></li><li><a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">Source code</a></li></ul></div>
+    </div>
+    <p class="foot-note">© <span data-year>2026</span> was?. Built for careful readers.</p>
+  </div>
+</footer>
+</body>
+</html>

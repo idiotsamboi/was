@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="was? mascot">
+<g transform="translate(0 0) scale(1.0)">
+  <path d="M33 9c0-3 2-5 5-5s5 2 5 4.6c0 2.6-2.6 3.4-4 4.8-.6.6-.8 1.3-.8 2.1" fill="none" stroke="#fffdf9" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="38.2" cy="19.6" r="1.7" fill="#fffdf9"/>
+  <rect x="8" y="22" width="48" height="36" rx="9" fill="#fffdf9"/>
+  <path d="M12 26h19v28H16a4 4 0 0 1-4-4z" fill="#3d5a80"/>
+  <path d="M33 26h19v24a4 4 0 0 1-4 4H33z" fill="#4a6a94"/>
+  <circle cx="22" cy="38" r="4" fill="#24211c"/><circle cx="23.4" cy="36.6" r="1.3" fill="#fffdf9"/>
+  <circle cx="42" cy="38" r="4" fill="#24211c"/><circle cx="43.4" cy="36.6" r="1.3" fill="#fffdf9"/>
+  <path d="M28 47q4 3 8 0" fill="none" stroke="#24211c" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>

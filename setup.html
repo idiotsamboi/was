@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setup — was?</title>
+  <meta name="description" content="Set up was? on Windows, Linux or a Raspberry Pi, add an AI key, and keep your library backed up.">
+  <meta name="theme-color" content="#f3ebd6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="was? home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reverse/horizontal.svg"><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"></picture></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="features.html">Features</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="setup.html" aria-current="page">Setup</a></li>
+      <li><a class="btn sm" href="download.html" data-dl="windowsInstaller">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">Setup</span>
+    <h1 class="reveal d1">Up and reading<br>in a few minutes.</h1>
+    <p class="lead reveal d2">Pick your platform. Each one is complete on its own.</p>
+  </div>
+</section>
+
+<!-- PLATFORM PICKER -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="plat">
+      <a href="#windows" class="reveal"><b>Windows</b><small>Installer or portable exe. About five minutes.</small></a>
+      <a href="#linux" class="reveal d1"><b>Linux</b><small>Any Debian or Ubuntu machine.</small></a>
+      <a href="#linux" class="reveal d2"><b>Raspberry Pi</b><small>Same steps as Linux, on a Pi or Orange Pi.</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- WINDOWS -->
+<section id="windows" class="tint">
+  <div class="wrap">
+    <div class="head center reveal"><span class="eyebrow">Windows</span><h2>Four steps, then you are reading.</h2></div>
+    <ol class="rail">
+      <li class="reveal"><h3>Download</h3><p>Was-Setup.exe or the portable file.</p></li>
+      <li class="reveal d1"><h3>Run it</h3><p>If SmartScreen warns, choose More info, then Run anyway.</p></li>
+      <li class="reveal d2"><h3>Set up</h3><p>Pick a library folder and create your account.</p></li>
+      <li class="reveal d3"><h3>Read</h3><p>Add a document and open it in the Reader.</p></li>
+    </ol>
+    <p class="note center reveal" style="margin-top:28px">Only one copy runs per Windows user at a time. <a href="download.html">Go to downloads</a></p>
+  </div>
+</section>
+
+<!-- LINUX -->
+<section id="linux">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Linux and Raspberry Pi</span>
+      <h2>One set of commands sets everything up.</h2>
+      <p class="lead" style="margin:0 auto">Needs Python 3.10 or newer. No database server, no Docker.</p>
+    </div>
+
+    <ol class="rail">
+      <li class="reveal"><h3>Install tools</h3><p>Python and git.</p></li>
+      <li class="reveal d1"><h3>Get the code</h3><p>Cloned into ~/was.</p></li>
+      <li class="reveal d2"><h3>Start the service</h3><p>Runs on boot, with nightly backups.</p></li>
+      <li class="reveal d3"><h3>Open and sign up</h3><p>Use the one-time setup code from the log.</p></li>
+    </ol>
+
+    <div class="card-box reveal" style="margin-top:44px">
+      <span class="eyebrow">Option A: copy the commands</span>
+      <h3 style="margin-bottom:6px">Paste them into your terminal.</h3>
+      <p class="note" style="margin-bottom:0">Read each command before you press Enter.</p>
+      <div class="cmd">
+        <code id="linux-cmds">sudo apt install -y python3 python3-venv git
+git clone https://github.com/idiotsamboi/was ~/was
+cd ~/was
+scripts/install.sh
+sudo cp deploy/was.service deploy/was-backup.service deploy/was-backup.timer /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now was was-backup.timer
+journalctl -u was | grep "setup code"</code>
+      </div>
+      <div class="cmd-bar">
+        <button class="btn" type="button" data-copy="linux-cmds" data-copy-status="copy-status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          Copy commands
+        </button>
+        <span class="copy-ok" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="card-box reveal" style="margin-top:24px">
+      <span class="eyebrow">Option B: run a script</span>
+      <h3 style="margin-bottom:6px">Download one file and run it.</h3>
+      <p class="note">A website cannot type into your terminal. This file runs the same steps, and you can read it first.</p>
+      <div class="cmd-bar" style="justify-content:flex-start">
+        <a class="btn" href="downloads/was-linux-setup.sh" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5"/><path d="M4 20.5h16"/></svg>
+          Download was-linux-setup.sh
+        </a>
+      </div>
+      <div class="cmd">
+        <code id="run-cmd">bash ~/Downloads/was-linux-setup.sh</code>
+      </div>
+      <div class="cmd-bar">
+        <button class="btn ghost sm" type="button" data-copy="run-cmd" data-copy-status="copy-status-2">Copy run command</button>
+        <span class="copy-ok" id="copy-status-2" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="card-box reveal" style="margin-top:24px">
+      <span class="eyebrow">Then</span>
+      <h3>Open the address from the service log and create the owner account.</h3>
+      <p class="note">The one-time setup code appears in the log. Check it with <code class="mono">journalctl -u was | grep "setup code"</code>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AI KEYS -->
+<section id="ai-keys" class="tint">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">AI keys (optional)</span>
+      <h2>Add one key, pick one provider.</h2>
+      <p class="lead">Reading, the library and notes work without a key. AI features need one. New to this? Start with OpenRouter: one key reaches several models.</p>
+    </div>
+    <div class="card-box reveal d1">
+      <div class="keys" style="margin-top:0">
+        <span>OpenRouter</span><span>Groq</span><span>Google Gemini</span><span>Cerebras</span><span>Mistral</span><span>Together AI</span><span>DeepSeek</span><span>OpenAI</span>
+      </div>
+      <p class="note" style="margin-top:16px">Keys are entered in the app, stored encrypted, and never shown again.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REMOTE + BACKUPS -->
+<section>
+  <div class="wrap">
+    <div class="split" style="gap:40px">
+      <div class="card-box reveal">
+        <span class="eyebrow">Other devices</span>
+        <h3>Reach it from a laptop or Chromebook.</h3>
+        <p class="note">By default the service listens only on the machine itself. Use a private network such as Tailscale, or a domain with HTTPS. Never expose the port directly to the internet.</p>
+        <div class="backup" style="justify-content:flex-start;margin-top:14px">
+          <span>Laptop</span><i>→</i><span>Tailscale</span><i>→</i><span>Your Pi</span>
+        </div>
+      </div>
+      <div class="card-box reveal d1">
+        <span class="eyebrow">Backups</span>
+        <h3>Nightly, and you can restore.</h3>
+        <p class="note">Keeps the 14 most recent copies. The backup includes the key file, so store copies privately.</p>
+        <div class="backup" style="justify-content:flex-start;margin-top:14px">
+          <span>Stop</span><i>→</i><span>Restore</span><i>→</i><span>Start</span>
+        </div>
+      </div>
+    </div>
+    <p class="note center reveal" style="margin-top:44px">Something not working? Check the service log first. Need more help? Open an issue on the <a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">project page</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><img src="assets/color/horizontal.svg" alt="was?" width="140" height="48"><p>Big ideas. Little bot.</p></div>
+      <div><ul><li><a href="features.html">Features</a></li><li><a href="download.html">Download</a></li><li><a href="setup.html">Setup</a></li></ul></div>
+      <div><ul><li><a href="privacy.html">Privacy</a></li><li><a href="setup.html#ai-keys">AI keys</a></li><li><a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">Source code</a></li></ul></div>
+    </div>
+    <p class="foot-note">© <span data-year>2026</span> was?. Built for careful readers.</p>
+  </div>
+</footer>
+</body>
+</html>

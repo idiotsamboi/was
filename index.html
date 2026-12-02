@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>was? — Big ideas. Little bot.</title>
+  <meta name="description" content="was? is a source-grounded reading companion for academic work. It keeps the thread of an argument, marks concepts and answers from your own sources.">
+  <meta name="theme-color" content="#f3ebd6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://was.example.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="was? — Big ideas. Little bot.">
+  <meta property="og:description" content="A source-grounded reading companion for academic work.">
+  <meta property="og:image" content="https://was.example.org/assets/graphics/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="was? home">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/reverse/horizontal.svg">
+        <img src="assets/color/horizontal.svg" alt="was?" width="140" height="48">
+      </picture>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="features.html">Features</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="setup.html">Setup</a></li>
+      <li><a class="btn sm" href="download.html" data-dl="windowsInstaller">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow reveal">A source-grounded reading companion</span>
+      <h1 class="reveal d1">Big ideas.<br>Little bot.</h1>
+      <p class="lead reveal d2">Read closely. Keep the thread of the argument. Get answers only from your own sources.</p>
+      <div class="btn-row reveal d3">
+        <a class="btn" href="download.html" data-dl="windowsInstaller">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5"/><path d="M4 20.5h16"/></svg>
+          Download for Windows
+        </a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <p class="note reveal d3" data-status id="download-status">Downloads open with the first public release. <a href="setup.html">Run it yourself</a> in the meantime.</p>
+      <div class="hero-badges reveal d4">
+        <img src="assets/badges/runs-on-your-computer.svg" alt="Runs on your own computer" width="280" height="44">
+        <img src="assets/badges/source-grounded.svg" alt="Source-grounded" width="180" height="44">
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="blob"></div>
+      <img class="mascot-float" src="assets/color/mark.svg" alt="" width="96" height="96">
+      <div class="window">
+        <div class="window-bar"><i></i><i></i><i></i></div>
+        <p>The author argues that employment depends on <span class="concept">aggregate demand</span>, not on wages alone. <span class="hl">The older view assumed supply creates its own demand.</span></p>
+        <p>The claim rests on a comparison of two accounts of the same downturn.</p>
+        <p>If demand falls short, output stalls.</p>
+      </div>
+      <div class="float f1">Defines<small>aggregate demand</small></div>
+      <div class="float f2">Argues<small>demand sets employment</small></div>
+      <div class="float f3">Evidence<small>two accounts compared</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b>5</b><span>levels of help, you choose</span></div>
+    <div class="stat"><b>9</b><span>reading roles on every argument</span></div>
+    <div class="stat"><b>6</b><span>research registries in one search</span></div>
+    <div class="stat"><b>8</b><span>AI providers you can plug in</span></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS: pipeline -->
+<section id="how">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>From a source to understanding, in four moves.</h2>
+    </div>
+    <div class="pipe">
+      <div class="pipe-step reveal" style="--c:var(--r-intro)">
+        <div class="pipe-node"><img src="assets/line-accent/library.svg" alt=""></div>
+        <span class="num">Step 01</span>
+        <h3>Gather</h3>
+      </div>
+      <div class="pipe-step reveal d1" style="--c:var(--r-evidence)">
+        <div class="pipe-node"><img src="assets/line-accent/reader.svg" alt=""></div>
+        <span class="num">Step 02</span>
+        <h3>Read</h3>
+      </div>
+      <div class="pipe-step reveal d2" style="--c:var(--r-argues)">
+        <div class="pipe-node"><img src="assets/line-accent/argument.svg" alt=""></div>
+        <span class="num">Step 03</span>
+        <h3>Map</h3>
+      </div>
+      <div class="pipe-step reveal d3" style="--c:var(--r-defines)">
+        <div class="pipe-node"><img src="assets/line-accent/flashcard.svg" alt=""></div>
+        <span class="num">Step 04</span>
+        <h3>Recall</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE TILES -->
+<section class="tint">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Inside</span>
+      <h2>One place for the whole reading.</h2>
+    </div>
+    <div class="tiles">
+      <article class="tile reveal" style="--c:var(--r-intro)">
+        <div class="chip"><img src="assets/line-accent/reader.svg" alt=""></div>
+        <h3>Reader</h3><p>Highlights, notes and side-by-side reading.</p><span class="tag">Read</span>
+      </article>
+      <article class="tile reveal d1" style="--c:var(--r-evidence)">
+        <div class="chip"><img src="assets/line-accent/library.svg" alt=""></div>
+        <h3>Library</h3><p>PDF, EPUB, Word, web pages and text, searchable.</p><span class="tag">Gather</span>
+      </article>
+      <article class="tile reveal d2" style="--c:var(--r-argues)">
+        <div class="chip"><img src="assets/line-accent/argument.svg" alt=""></div>
+        <h3>Argument map</h3><p>See premises, evidence and conclusions connect.</p><span class="tag">Map</span>
+      </article>
+      <article class="tile reveal" style="--c:var(--r-response)">
+        <div class="chip"><img src="assets/line-accent/concept-map.svg" alt=""></div>
+        <h3>Concept graph</h3><p>Trace a term through every document you own.</p><span class="tag">Connect</span>
+      </article>
+      <article class="tile reveal d1" style="--c:var(--r-objection)">
+        <div class="chip"><img src="assets/line-accent/question.svg" alt=""></div>
+        <h3>Guided questions</h3><p>Help that starts with a question, not an answer.</p><span class="tag">Think</span>
+      </article>
+      <article class="tile reveal d2" style="--c:var(--r-conclusion)">
+        <div class="chip"><img src="assets/line-accent/flashcard.svg" alt=""></div>
+        <h3>Study and recall</h3><p>Flashcards, checks and reading plans with a finish date.</p><span class="tag">Remember</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ARGUMENT MAP -->
+<section>
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Argument map</span>
+      <h2>Structure you can see at a glance.</h2>
+    </div>
+    <div class="reveal d1">
+    <div class="amap" role="img" aria-label="Example argument map: Defines leads to Argues; Argues leads to Illustrates and Objects; Objects leads to Responds, which leads to Concludes.">
+      <svg viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true"><path d="M300 230 C500.0 230, 500.0 170, 700 170"/><path d="M700 170 C890.0 170, 890.0 270, 1080 270"/><path d="M700 170 C630.0 170, 630.0 560, 560 560"/><path d="M560 560 C770.0 560, 770.0 600, 980 600"/><path d="M980 600 C1180.0 600, 1180.0 440, 1380 440"/><path d="M1080 270 C1230.0 270, 1230.0 440, 1380 440"/></svg>
+        <div class="anode float-n" style="--c:var(--r-defines); left:18.750%; top:25.556%">Defines</div>
+        <div class="anode d-2" style="--c:var(--r-argues); left:43.750%; top:18.889%">Argues</div>
+        <div class="anode " style="--c:var(--r-evidence); left:67.500%; top:30.000%">Illustrates</div>
+        <div class="anode d-4" style="--c:var(--r-objection); left:35.000%; top:62.222%">Objects</div>
+        <div class="anode float-n" style="--c:var(--r-response); left:61.250%; top:66.667%">Responds</div>
+        <div class="anode d-2" style="--c:var(--r-conclusion); left:86.250%; top:48.889%">Concludes</div>
+    </div>
+    <p class="amap-caption">Each node is a passage with a reading role. Colours carry meaning and every role is labelled.</p>
+    </div>
+    <ul class="roles" aria-label="Reading roles">
+      <li style="--c:var(--r-defines)">Defines</li>
+      <li style="--c:var(--r-intro)">Introduces</li>
+      <li style="--c:var(--r-evidence)">Evidence</li>
+      <li style="--c:var(--r-assumption)">Assumption</li>
+      <li style="--c:var(--r-argues)">Argues</li>
+      <li style="--c:var(--r-objection)">Objection</li>
+      <li style="--c:var(--r-response)">Response</li>
+      <li style="--c:var(--r-conclusion)">Concludes</li>
+      <li style="--c:var(--r-qualification)">Qualification</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PRIVACY DIAGRAM -->
+<section class="tint">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Privacy</span>
+      <h2>Your sources stay on your side.</h2>
+    </div>
+    <div class="boundary reveal">
+      <div class="zone home">
+        <h3><img src="assets/line-accent/local-home.svg" alt="">Your computer</h3>
+        <div class="items">
+          <span>Library</span><span>Notes</span><span>Highlights</span><span>Backups</span>
+        </div>
+      </div>
+      <div class="pipe-arrow" aria-hidden="true">
+        <div class="line"></div>
+        <strong>Only when you ask</strong>
+        <div class="line"></div>
+      </div>
+      <div class="zone">
+        <h3><img src="assets/line-accent/key.svg" alt="">Your chosen AI provider</h3>
+        <div class="items two">
+          <span>The passages for that one request</span>
+        </div>
+      </div>
+    </div>
+    <div class="never reveal d1">
+      <span>AI keys never shown again</span>
+      <span>Local network addresses blocked</span>
+      <span>Nightly backups you control</span>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDED QUESTIONS LADDER -->
+<section>
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Guided questions</span>
+      <h2>Turn up the help only when you need it.</h2>
+      <p class="lead" style="margin:0 auto">Choose a level for each document. Level 1 leaves the reasoning to you.</p>
+    </div>
+    <div class="ladder">
+      <div class="rung reveal" style="--c:var(--r-evidence)"><span class="n">1</span><div><b>Independent reading</b><small>You read alone. The bot stays quiet.</small></div><div class="bar"><i style="width:20%"></i></div></div>
+      <div class="rung reveal d1" style="--c:var(--r-defines)"><span class="n">2</span><div><b>Definitions and context</b><small>Terms and background on request.</small></div><div class="bar"><i style="width:40%"></i></div></div>
+      <div class="rung reveal d2" style="--c:var(--r-intro)"><span class="n">3</span><div><b>Guided questions and hints</b><small>Prompts that help you reason it out.</small></div><div class="bar"><i style="width:60%"></i></div></div>
+      <div class="rung reveal d3" style="--c:var(--r-argues)"><span class="n">4</span><div><b>Argument analysis</b><small>Structure, objections and assumptions.</small></div><div class="bar"><i style="width:80%"></i></div></div>
+      <div class="rung reveal d4" style="--c:var(--r-conclusion)"><span class="n">5</span><div><b>Research and interpretation</b><small>Sources, comparison and interpretation.</small></div><div class="bar"><i style="width:100%"></i></div></div>
+    </div>
+    <p class="ladder-cap">Each level is enforced by the app, not just suggested.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band reveal">
+      <img class="mascot-bg" src="assets/mark-knockout.svg" alt="" aria-hidden="true">
+      <h2>Start with the text you are reading tonight.</h2>
+      <p>Bring one essay or chapter and see what its argument is doing.</p>
+      <div class="btn-row">
+        <a class="btn light" href="download.html" data-dl="windowsInstaller">Download for Windows</a>
+        <a class="btn ghost-light" href="setup.html">Run it on Linux or a Raspberry Pi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="assets/color/horizontal.svg" alt="was?" width="140" height="48">
+        <p>Big ideas. Little bot.</p>
+      </div>
+      <div>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="setup.html">Setup</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="setup.html#ai-keys">AI keys</a></li>
+          <li><a href="https://github.com/idiotsamboi/was" data-repo rel="noopener">Source code</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">© <span data-year>2026</span> was?. Built for careful readers.</p>
+  </div>
+</footer>
+</body>
+</html>

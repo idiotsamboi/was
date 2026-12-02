@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Argument map showing reading roles">
+<rect width="1600" height="900" fill="#f6f4ef"/>
+<defs><pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#e3ded3"/></pattern></defs><rect width="1600" height="900" fill="url(#dots)"/>
+<path d="M300 230 C500.0 230, 500.0 170, 700 170" fill="none" stroke="#3d5a80" stroke-opacity=".35" stroke-width="3"/>
+<path d="M700 170 C890.0 170, 890.0 270, 1080 270" fill="none" stroke="#3d5a80" stroke-opacity=".35" stroke-width="3"/>
+<path d="M700 170 C630.0 170, 630.0 560, 560 560" fill="none" stroke="#3d5a80" stroke-opacity=".35" stroke-width="3"/>
+<path d="M560 560 C770.0 560, 770.0 600, 980 600" fill="none" stroke="#3d5a80" stroke-opacity=".35" stroke-width="3"/>
+<path d="M980 600 C1180.0 600, 1180.0 440, 1380 440" fill="none" stroke="#3d5a80" stroke-opacity=".35" stroke-width="3"/>
+<path d="M1080 270 C1230.0 270, 1230.0 440, 1380 440" fill="none" stroke="#3d5a80" stroke-opacity=".35" stroke-width="3"/>
+<rect x="185" y="194" width="230" height="72" rx="16" fill="#fffdf9" stroke="#6a4c93" stroke-width="3"/>
+<rect x="185" y="194" width="8" height="72" rx="4" fill="#6a4c93"/>
+<text x="300" y="239" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#6a4c93">Defines</text>
+<rect x="585" y="134" width="230" height="72" rx="16" fill="#fffdf9" stroke="#b0702a" stroke-width="3"/>
+<rect x="585" y="134" width="8" height="72" rx="4" fill="#b0702a"/>
+<text x="700" y="179" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#b0702a">Argues</text>
+<rect x="965" y="234" width="230" height="72" rx="16" fill="#fffdf9" stroke="#3d7a4f" stroke-width="3"/>
+<rect x="965" y="234" width="8" height="72" rx="4" fill="#3d7a4f"/>
+<text x="1080" y="279" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#3d7a4f">Illustrates</text>
+<rect x="445" y="524" width="230" height="72" rx="16" fill="#fffdf9" stroke="#9b3d6b" stroke-width="3"/>
+<rect x="445" y="524" width="8" height="72" rx="4" fill="#9b3d6b"/>
+<text x="560" y="569" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#9b3d6b">Objects</text>
+<rect x="865" y="564" width="230" height="72" rx="16" fill="#fffdf9" stroke="#2f7f86" stroke-width="3"/>
+<rect x="865" y="564" width="8" height="72" rx="4" fill="#2f7f86"/>
+<text x="980" y="609" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#2f7f86">Responds</text>
+<rect x="1265" y="404" width="230" height="72" rx="16" fill="#fffdf9" stroke="#a33a2c" stroke-width="3"/>
+<rect x="1265" y="404" width="8" height="72" rx="4" fill="#a33a2c"/>
+<text x="1380" y="449" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#a33a2c">Concludes</text>
+</svg>
