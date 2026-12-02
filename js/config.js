@@ -4,7 +4,7 @@
 window.WAS_SITE = {
   siteUrl: "https://was.example.org",           // set to the real domain before launch
   repoUrl: "https://github.com/idiotsamboi/was",
-  releasesLive: false,                           // flip to true after the first public release
+  releasesLive: true,                           // flip to true after the first public release
   releasesUrl: "https://github.com/idiotsamboi/was/releases/latest",
   downloads: {
     // filenames come from .github/workflows/windows.yml and packaging/windows/build.ps1
